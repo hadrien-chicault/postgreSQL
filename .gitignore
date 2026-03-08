@@ -1,0 +1,50 @@
+# ─── Credentials & config sensible ───
+.env
+*.env
+.env.*
+secrets.yml
+pgpass
+
+# ─── PostgreSQL ───
+*.sql.bak
+*.dump
+*.backup
+pg_dump/
+data/
+
+# ─── Python (si utilisé) ───
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.code-workspace
+
+# ─── OS Windows ───
+Thumbs.db
+desktop.ini
+
+# ─── Notebooks ───
+.ipynb_checkpoints/
+
+# ─── Data (le .sql dump est lourd) ───
+*.sql
+*.dump
+*.csv
+data/
+
+# ─── Python ───
+__pycache__/
+*.pyc
+.venv/
+
+# ─── OS Windows ───
+Thumbs.db
+desktop.ini
+
+# ─── IDE ───
+.vscode/
